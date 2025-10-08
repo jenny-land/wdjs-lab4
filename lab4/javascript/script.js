@@ -22,10 +22,10 @@ function loadSlides() {
     listContainer.classList.add("hidden")
   });
 
-   const slideContainers = document.querySelectorAll(".slide-container");
+   const slideshowContainers = document.querySelectorAll(".slideshow-container");
 
-  slideContainers.forEach((slideContainer, i) => {
-    slideContainer.classList.remove("hidden")
+  slideshowContainers.forEach((slideshowContainer, i) => {
+    slideshowContainer.classList.remove("hidden")
   });
 }
 
