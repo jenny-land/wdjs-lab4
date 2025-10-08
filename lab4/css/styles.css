@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  color: aliceblue;
+  text-align: center;
+  background: #000000;
+  margin: 0;
+  padding: 20px;
+}
+p {
+  font-size: 1.2em;
+}
+
+.slideshow-container {
+  position: relative;
+  max-width: 600px;
+  margin: auto;
+}
+
+.slide {
+  display: none;
+  width: 100%;
+  border-radius: 8px;
+}
+
+button {
+  cursor: pointer;
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 16px;
+  border-radius: 16px;
+  opacity: 0.5;
+}
+
+.prev, .next {
+  background-color: #727272;
+  color: white;
+  border: none;
+}
