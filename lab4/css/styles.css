@@ -16,6 +16,10 @@ p {
   margin: auto;
 }
 
+.hidden {
+  display: none ;
+}
+
 .slide {
   display: none;
   width: 100%;

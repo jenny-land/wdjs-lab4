@@ -15,6 +15,22 @@ function showSlide(index) {
 function changeSlide(direction) {
   showSlide(currentSlide + direction);
 }
+function loadSlides() {
+  const listContainers = document.querySelectorAll(".list-container");
+
+  listContainers.forEach((listContainer, i) => {
+    listContainer.classList.add("hidden")
+  });
+
+   const slideContainers = document.querySelectorAll(".slide-container");
+
+  slideContainers.forEach((slideContainer, i) => {
+    slideContainer.classList.remove("hidden")
+  });
+}
+
+
+loadSlides()
 
 // Initial display
 showSlide(currentSlide);
